@@ -1,0 +1,5 @@
+Welcome to the Proyecto-Integrador-1 wiki!
+This project is a webpage made mainly in Python with Django. Aimed to aid a traditional clothing business to manage, coordinate and keep track of their operations.
+
+The product is a webpage which idea is giving a textile company a simple and more advanced way of coordinating and having registry of the stage of production every product is in. Aiding in the fast paced, high-stakes way of working the fashion industry adheres to, by making it not only safer but scalable.
+The system allows each member of the production line to better understand their responsibilities at any given time, plan ahead, and time their efforts more effectively and efficiently. It also will register the flow and important checkpoints of this process allowing managers to track their orders and better understand not only the workings of individual modules but also the whole process. This macro vision will allow them to make strategic decisions and identify potential weaknesses in the production line.
