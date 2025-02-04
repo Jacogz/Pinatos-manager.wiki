@@ -11,6 +11,6 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * This week I´ll be working on defining and prioritizing the 20 requisites of the system based on the knowledge I gained of the client's needs.
 * Haven't found any obstacles worth noting.
 ## Juan José
--Last week i was thinking and researching about problems that could possibly become the focus of the project.
--This week i did the product vision board, it was challenging to find and describe an specific problematic for us to tackle with this project, but thanks to the teacher´s help we were able to limit the problematic making it way easier for us to find a way to do a mvp.
--There was no obstacle that really obstructed the work.
+* Last week i was thinking and researching about problems that could possibly become the focus of the project.
+* This week i did the product vision board, it was challenging to find and describe an specific problematic for us to tackle with this project, but thanks to the teacher´s help we were able to limit the problematic making it way easier for us to find a way to do a mvp.
+* There was no obstacle that really obstructed the work.
