@@ -2,3 +2,7 @@
 ![Domain model v1](https://github.com/user-attachments/assets/548539bb-8930-4b0f-b511-f9989b9a5888)
 # Requisites
 [Requisites v1](https://eafit-my.sharepoint.com/:x:/g/personal/jgiraldoz_eafit_edu_co/EaMOr-HgZdZClgjmdqC27X4Bqm-hadNpbGLqqCnGXc2E7A?e=yhZkTq)
+# Elevator Pitch
+##**V1**
+Did you know the textile industry in Colombia has over a hundred years of trajectory? It's an ever-growing business, so high stakes and fast paced that entrepreneurs in the industry can hardly keep up with it while juggling trends, costs, production costs and logistics, branding, marketing... The devil wears prada said some sage sometime.
+Pinatos is looking to become one of those high quality, low cost, clothing brands friendly with student's and young adult's pockets, in our work towards impacting the life of these people with simple, reliable and fashionable garments we've found that the of making clothes entails complexities that quickly become hard to handle. This is why we've taken upon ourselves to develop a tool that supports production and management processes in an approachable manner, allowing for organized operations and traceable performance.
