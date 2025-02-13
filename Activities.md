@@ -1,5 +1,5 @@
 # Domain model
-![Domain model v1](https://github.com/user-attachments/assets/548539bb-8930-4b0f-b511-f9989b9a5888)
+![Domain model v1]![image](https://github.com/user-attachments/assets/6657622c-ffa1-4a67-b5cf-60d200a73c11)
 # Requisites
 [Requisites v1](https://eafit-my.sharepoint.com/:x:/g/personal/jgiraldoz_eafit_edu_co/EaMOr-HgZdZClgjmdqC27X4Bqm-hadNpbGLqqCnGXc2E7A?e=yhZkTq)
 # Elevator Pitch
