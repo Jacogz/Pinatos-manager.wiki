@@ -26,10 +26,10 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 
 # Weekly 3 13/2/25
 
-Juan José:
+### **Juan José**
 
-Last week i worked on the domain model and made a bit of research on django, also looked a bit into what is pillow.
+* Last week i worked on the domain model and made a bit of research on django, also looked a bit into what is pillow.
 
-This week I will be doing principally django experimentation, and maybe start working in basics of the project.
+* This week I will be doing principally django experimentation, and maybe start working in basics of the project.
 
-My main problem last week was organizing my time because of other responsabilities i have to attend.
+* My main problem last week was organizing my time because of other responsabilities i have to attend.
