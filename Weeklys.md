@@ -23,13 +23,12 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * Last week I worked on the requisites, their formulation and prioritization, I also worked on the first sketches of the domain model, the main entities of the system and the more obvious relations between them.
 * This Week I'll be making sure the requisites are on point with the syntax instructed, I'll also be working on the first models and views in Django.
 * Main obstacle I found this week was time management, given the times we are supposed to post the updates.
-
 # Weekly 3 13/2/25
-
 ### **Juan José**
-
 * Last week i worked on the domain model and made a bit of research on django, also looked a bit into what is pillow.
-
 * This week I will be doing principally django experimentation, and maybe start working in basics of the project.
-
 * My main problem last week was organizing my time because of other responsabilities i have to attend.
+### **Jacobo**
+* Last week I worked on rewriting the system requisites according to the template specified.
+* This week I'll be working mainly on the first deliverable of the project and production of a functional demo.
+* Teamwork has been the greatest challenge this far
