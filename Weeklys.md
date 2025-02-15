@@ -24,7 +24,7 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * This Week I'll be making sure the requisites are on point with the syntax instructed, I'll also be working on the first models and views in Django.
 * Main obstacle I found this week was time management, given the times we are supposed to post the updates.
 
-#Weekly 3 13/2/25
+# Weekly 3 13/2/25
 
 Juan José:
 
