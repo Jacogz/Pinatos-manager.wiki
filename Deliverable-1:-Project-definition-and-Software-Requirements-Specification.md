@@ -105,7 +105,7 @@ Some limitations regarding the PMS:
 |FR-3|The design manager shall provide permitted users with the ability to create, search, update and delete designs and collections.|
 |FR-4|The production manager shall provide permitted users with the ability to create, search, update and delete garments using existing design information.|
 |FR-5|The production manager shall provide permitted users with the ability to create batches of garments and assign them to a third party workshops for production.|
-|FR-6|During the production of a batch the production manager shall display the third party workshop it was assigned to, the time of assignment and expected delivery time.|
+|FR-6|During the production of a batch the production manager should display the third-party workshop it was assigned to, the time of assignment and expected delivery time.|
 |FR-7|The production manager shall provide admin users with the ability to register third party workshops with their detail and contact information.|
 |FR-8|After a third party delivers a batch from production the production manager shall register the delivery and mark it as on time or delayed depending on the actual and expected delivery date.|
 |FR-9|After a third party delivers a batch from production, the system shall provide permitted users with the ability to mark the batch as reviewed and specify the number of imperfect units.|
@@ -155,3 +155,22 @@ in the database.|
 * The application's code must be structured, commented and documented according to industry standards. So that new developers can approach it easily.
  
 # **Video**
+Hello! My name is Jacobo, Im performing as product owner and developer in the making of the Pinatos Management System. Did you know the textile industry in Colombia has over a hundred years of trajectory? It's an ever-growing business, so high stakes and fast paced that entrepreneurs in the industry can hardly keep up with it while juggling trends, costs, production costs and logistics, branding, marketing... The devil wears prada said some sage sometime.   
+Pinatos is looking to become one of those high quality, low cost, clothing brands friendly with students' and young adults' pockets, in our work towards impacting the life of these people with simple, reliable and fashionable garments we've found that the of making clothes entails complexities that quickly become hard to handle. This is why we've taken upon ourselves to develop a tool that supports production and management processes in an approachable manner, allowing for organized operations and traceable performance.  
+Our management system will allow Pinatos and other small clothing brands to, within a single tool, manage designs and collections, trace production of garments in real time tracking third-party workshops involved in diverse production stages, and monitor finances through supply purchase and sales registry. 
+Our top 12 functional requirements are:
+|**Code**|**Requirement**|
+|-|-|
+|FR-3|The design manager shall provide permitted users with the ability to create, search, update and delete designs and collections.|
+|FR-4|The production manager shall provide permitted users with the ability to create, search, update and delete garments using existing design information.|
+|FR-5|The production manager shall provide permitted users with the ability to create batches of garments and assign them to a third party workshops for production.|
+|FR-7|The production manager shall provide admin users with the ability to register third party workshops with their detail and contact information.|
+|FR-8|After a third party delivers a batch from production the production manager shall register the delivery and mark it as on time or delayed depending on the actual and expected delivery date.|
+|FR-10|After a batch is reviewed the inventory manager shall register the input of corresponding units.|
+|FR-11|The financial manager shall provide permitted users with the ability to create, search, update and delete clients.|
+|FR-12|The financial manager shall provide permitted users with the ability to register and search sales specifying client, garments and other pertinent information|
+|FR-13|As soon as a sale is completed the inventory manager shall deduct the sold units from inventory.|
+|FR-9|After a third party delivers a batch from production, the system should provide permitted users with the ability to mark the batch as reviewed and specify the number of imperfect units.|
+|FR-6|During the production of a batch the production manager should display the third-party workshop it was assigned to, the time of assignment and expected delivery time.|
+|FR-14|The system should provide admin users with the ability to see the history of batches assigned to each third party workshop displaying the delivery and imperfect units details.|
+|FR-15|The financial manager should be able to produce sales reports with information of interest given a beginning and end dates.|
