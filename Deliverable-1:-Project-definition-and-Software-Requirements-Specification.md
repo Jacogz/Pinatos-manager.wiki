@@ -142,8 +142,7 @@ Some limitations regarding the PMS:
  ## **Logical Database Requirements**
 |**Code**|**Requirement**|
 |-|-|
-|LDR-1|The system shall validate user input using predefined data validation rules before storing it
-in the database.|
+|LDR-1|The system shall validate user input using predefined data validation rules before storing it in the database.|
 |LDR-2|The user table shall have a 1 to many relationship with the permission table to handle user access control.|
 |LDR-3|The user passwords stored in the database shall be encrypted complying with industry encryption standards to ensure safe access control.|
 |LDR-4|Design and receipt tables shall have a column with unique indexes per row to improve search response times and reduce database loads.|
