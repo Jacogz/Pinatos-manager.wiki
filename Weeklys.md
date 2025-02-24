@@ -32,3 +32,7 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * Last week I worked on rewriting the system requisites according to the template specified.
 * This week I'll be working mainly on the first deliverable of the project and production of a functional demo.
 * Teamwork has been the greatest challenge this far
+# Weekly 4 21/2/25
+* Last week I worked on the demo of the prioritized requisites for sprint 1.
+* This week I'll be working on sprint planning for sprint 2 and approaching bootstrap.
+* Haven't found any obstacles worth noting.
