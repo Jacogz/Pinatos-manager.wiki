@@ -36,3 +36,7 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * Last week I worked on the demo of the prioritized requisites for sprint 1.
 * This week I'll be working on sprint planning for sprint 2 and approaching bootstrap.
 * Haven't found any obstacles worth noting.
+# Weekly 5 27/2/25
+* Last week I worked on the templates and front end in general for the demo functionalities.
+* This week I'll be working on Developing the requisites for sprint 2 and high level design diagram.
+* No obstacles worth noting.
