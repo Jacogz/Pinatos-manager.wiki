@@ -11,3 +11,6 @@ Our management system will allow Pinatos and other small clothing brands to, wit
 
 #High level design diagram
 ![HLD PMS](https://github.com/user-attachments/assets/5c554f12-36d8-4531-b768-b6a026479145)
+
+# Data model
+![Modelo de datos](https://github.com/user-attachments/assets/b30d88b7-9f6a-4490-867b-510ea2c5791e)
