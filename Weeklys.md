@@ -40,3 +40,7 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * Last week I worked on the templates and front end in general for the demo functionalities.
 * This week I'll be working on Developing the requisites for sprint 2 and high level design diagram.
 * No obstacles worth noting.
+#Weekly 6 6/3/25
+* Last week I worked on the database model for PMS.
+* This week I'll be working on the system's integration with a MySQL external database.
+* Main obstacle through this week was resolving some ambiguity in the database structure.
