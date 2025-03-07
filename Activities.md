@@ -9,7 +9,7 @@ Did you know the textile industry in Colombia has over a hundred years of trajec
 Pinatos is looking to become one of those high quality, low cost, clothing brands friendly with student's and young adult's pockets, in our work towards impacting the life of these people with simple, reliable and fashionable garments we've found that the of making clothes entails complexities that quickly become hard to handle. This is why we've taken upon ourselves to develop a tool that supports production and management processes in an approachable manner, allowing for organized operations and traceable performance.
 Our management system will allow Pinatos and other small clothing brands to, within a single tool, manage designs and collections, trace production of garments in real time tracking third-party workshops they might hire
 
-#High level design diagram
+# High level design diagram
 ![HLD PMS](https://github.com/user-attachments/assets/5c554f12-36d8-4531-b768-b6a026479145)
 
 # Data model
