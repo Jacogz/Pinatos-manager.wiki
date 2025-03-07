@@ -14,3 +14,7 @@ Our management system will allow Pinatos and other small clothing brands to, wit
 
 # Data model
 ![Modelo de datos](https://github.com/user-attachments/assets/b30d88b7-9f6a-4490-867b-510ea2c5791e)
+
+# Component diagram
+
+![Component diagram](https://github.com/user-attachments/assets/bbd77979-5869-4506-a670-b2bdd13b9879)
