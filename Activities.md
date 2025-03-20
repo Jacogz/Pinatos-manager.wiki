@@ -17,9 +17,8 @@ Our management system will allow Pinatos and other small clothing brands to, wit
 
 # Component diagram
 
-![Component diagram](https://github.com/user-attachments/assets/bbd77979-5869-4506-a670-b2bdd13b9879)
+![Deployment Diagram](https://github.com/user-attachments/assets/ba06b348-1aab-42f4-a50e-8c810babcf24)
 
 # Deployment diagram
 
-
-![Deployment Diagram](https://github.com/user-attachments/assets/773c9627-1911-4de2-8866-acb618ca2cea)
+![Deployment Diagram](https://github.com/user-attachments/assets/9fdd391d-58ae-4f57-b708-3f0535e35ce4)
