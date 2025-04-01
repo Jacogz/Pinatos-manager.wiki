@@ -48,3 +48,7 @@ Weekly meetings where we'll be sharing the answers to the following questions pe
 * Last week I worked on the backend side of the batch assignment logic.
 * This week I'll be making functional templates for this logic and making some touch up of architecture diagrams.
 * Main obstacle has been managing time and effort for distinct requirements, having structure while working.
+# Weekly 8 30/3/25
+* Last week I worked on the second deliverable of the project including architecture, data, logical and physical diagramming.
+* This week I will be working on the templates and styles for the production module, improving usability and aesthetics.
+* It's becoming harder and harder to keep up with the development by myself. I'm looking for strategies to optimize my work.
