@@ -41,3 +41,4 @@
 | Las colecciones son difíciles de distinguir al navegar                    | Implementar imágenes para colecciones                                               | No                             |
 | Los diseños se ven irregulares al navegar                                 | Implementar cambios a la interfaz, limitar el tamaño de imagen                      | No                             |
 # **Video**
+https://youtu.be/_pC1-nrM8UE
